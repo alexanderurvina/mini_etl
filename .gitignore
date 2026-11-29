@@ -1,0 +1,9 @@
+# Libro original de la prueba: incluye el ejercicio 2, que no se publica
+data/fuente_original.xlsx
+
+# Respaldos y archivos temporales
+*.bak
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
