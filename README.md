@@ -56,7 +56,7 @@ El orden importa: primero se corrige el texto y al final se quitan los duplicado
 ## Estructura del repositorio
 
 ```
-truper_etl/
+mini_etl/
 ├── etl.ipynb          # Notebook con todo el proceso, paso a paso
 ├── data/
 │   ├── raw/           # 21 CSV por país (ya con los errores simulados)
